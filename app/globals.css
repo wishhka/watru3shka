@@ -24,3 +24,204 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #eeeeec;
+  color: #292929;
+  font-family: Arial, sans-serif;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.header {
+  height: 80px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  border-bottom: 1px solid #d5d5d2;
+  position: sticky;
+  top: 0;
+  background: #eeeeec;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #292929;
+  text-decoration: none;
+}
+
+.logo span, .hero h1 span {
+  color: #999;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #777;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.search {
+  width: 270px;
+  padding: 12px;
+  border: none;
+  outline: none;
+  border-radius: 30px;
+  background: #dededb;
+}
+
+.addButton {
+  background: #292929;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 20px;
+}
+
+main {
+  padding: 0 6%;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.hero {
+  padding: 90px 0 75px;
+}
+
+.label {
+  color: #888;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(55px, 7vw, 85px);
+  letter-spacing: -5px;
+  line-height: 1;
+}
+
+.heroText {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 350px;
+  margin-top: 25px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.sectionHeader span, .pinInfo p {
+  color: #999;
+  font-size: 12px;
+}
+
+.gallery {
+  columns: 4 220px;
+  gap: 20px;
+}
+
+.pin {
+  break-inside: avoid;
+  margin-bottom: 25px;
+}
+
+.pinImage {
+  height: 260px;
+  background: #d5d5d2;
+  border-radius: 12px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.image1 { height: 340px; }
+.image2 { height: 220px; }
+.image3 { height: 290px; }
+
+.pinImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+}
+
+.placeholder {
+  color: #999;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.heart {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  background: #eeeeec;
+  font-size: 20px;
+}
+
+.pinInfo {
+  padding: 12px 3px;
+}
+
+.pinInfo h3 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+footer {
+  margin-top: 80px;
+  padding: 30px 6%;
+  border-top: 1px solid #d5d5d2;
+  display: flex;
+  gap: 15px;
+}
+
+footer p {
+  color: #999;
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  .header {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 18px 5%;
+  }
+
+  nav { display: none; }
+  .search { order: 3; width: 100%; }
+  main { padding: 0 5%; }
+  .hero { padding: 60px 0; }
+  .gallery { columns: 2 130px; }
+}
